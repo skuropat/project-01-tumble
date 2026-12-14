@@ -29,7 +29,7 @@
 - Later: jsfxr-style sound effects + Tone.js electronic loop that speeds up in the last 10s.
 
 ## Milestones
-- [ ] M1: platform + rolling physics ball, camera follow, shadows, keyboard + touch, deployed to Pages.
+- [x] M1: platform + rolling physics ball, camera follow, shadows, keyboard + touch, deployed to Pages.
 - [ ] M2: tiles crack + drop 1s after leaving; fall = game over; instant restart.
 - [ ] M3: orbs + 60s timer + score UI.
 - [ ] M4: sound effects + Tone.js loop.
